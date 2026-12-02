@@ -100,7 +100,7 @@ nav a.on{
 }
 .btn.alt
 {
-    background:var(--teal)
+    background:var(--teal);
 }
 .btn.out{
     background:none;
